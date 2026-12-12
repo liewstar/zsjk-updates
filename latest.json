@@ -1,18 +1,18 @@
 {
   "id": "com.joinquant.nsh",
-  "version": "1.2.4",
-  "notes": "- 评论区：点一条回复就能回复它，点楼中楼的一行回复那个人（楼中楼也能回复了）。\n- 点头像、名字进个人主页；回复里的 @名字 也能点。\n- 写回复时输入 @ 会提示名字。\n- 回复里附带的回测显示成卡片，点开就是那次回测。\n- 修好了楼中楼「查看全部」有时不出现的问题。\n",
+  "version": "1.2.5",
+  "notes": "- 写帖子时键盘弹出来，正文铺满屏幕、光标那一行一直看得见，不会再被输入法挡住。\n- 发帖插图片更稳。\n- 帖子正文的换行和网站一样了；单独一行的图片铺满宽度，不再挤成一小条。\n- 返回更顺手：在其他标签页按返回先回首页，首页按两次才退出；从帖子返回不会再一下退出 App。\n- 点自己的名字能打开自己的主页了。\n- 「我的」上的策略数和「我的策略」列表对得上了，切到「我的」时积分、关注等数字也会刷新。\n",
   "platforms": {
     "android": {
-      "url": "https://github.com/liewstar/zsjk-updates/releases/download/v1.2.4/zsjk-1.2.4.apk"
+      "url": "https://github.com/liewstar/zsjk-updates/releases/download/v1.2.5/zsjk-1.2.5.apk"
     }
   },
   "package": {
-    "version": "1.2.4",
-    "build": 22,
-    "url": "com.joinquant.nsh-22.nshpkg",
-    "sha256": "8fa5f029cd3faa5574a2d316851eb710b61a65b7be8ced0c9f499219aff54de2",
-    "size": 810884,
+    "version": "1.2.5",
+    "build": 23,
+    "url": "com.joinquant.nsh-23.nshpkg",
+    "sha256": "c239f1a75396a79217d45667925f8b84034462ebcd2e8a16157c79c81875441f",
+    "size": 815936,
     "minRuntime": "0.9.0"
   }
 }
