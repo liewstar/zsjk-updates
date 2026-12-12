@@ -1,18 +1,18 @@
 {
   "id": "com.joinquant.nsh",
-  "version": "1.2.0",
-  "notes": "- 策略代码编辑器：长按选中文字弹出「剪切、复制、粘贴、全选」，长按空白处可以粘贴；右上角加了撤销、重做。\n",
+  "version": "1.2.1",
+  "notes": "- 登录过期会自动发现：「我的」立刻变成未登录，并提示重新登录，不会再看起来登着却处处报「请先登录」「请求非法」。\n- 回测运行中能看到进度：已跑到哪天、百分比、实时收益曲线；可以返回去做别的，回测在聚宽服务器上接着跑。\n- 「我的策略」顶部列出正在运行的回测，点进去看进度；策略列表现在包含全部策略（以前只显示跑过回测的）。\n- 克隆过的文章再点「克隆」直接打开那份策略，不会重复克隆。\n",
   "platforms": {
     "android": {
-      "url": "https://github.com/liewstar/zsjk-updates/releases/download/v1.2.0/zsjk-1.2.0.apk"
+      "url": "https://github.com/liewstar/zsjk-updates/releases/download/v1.2.1/zsjk-1.2.1.apk"
     }
   },
   "package": {
-    "version": "1.2.0",
-    "build": 18,
-    "url": "com.joinquant.nsh-18.nshpkg",
-    "sha256": "f079ef88df7289533eb56890042f8b3ed985064712baad81623f1cab5520e953",
-    "size": 743690,
+    "version": "1.2.1",
+    "build": 19,
+    "url": "com.joinquant.nsh-19.nshpkg",
+    "sha256": "4f5654d9be42ed82cee667a0f148fe4964e04e17b5b84c37508dd9f39f6c10cb",
+    "size": 761636,
     "minRuntime": "0.9.0"
   }
 }
