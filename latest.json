@@ -1,18 +1,18 @@
 {
   "id": "com.joinquant.nsh",
-  "version": "1.2.3",
-  "notes": "- 需要新安装包时，检查更新（包括打开 App 时自动检查）直接弹出安装包更新，不用再重开一次。\n- 「我的策略」重新设计：一行一个策略，点进去是「编辑代码」和这个策略的回测记录（区间、运行时间、收益或状态）。\n- 我的收藏里的帖子能点开了。\n- 改代码时键盘弹出来，代码区铺到键盘上沿，不再被底部按钮挤小。\n- 拼图验证的滑块加了箭头。\n",
+  "version": "1.2.4",
+  "notes": "- 评论区：点一条回复就能回复它，点楼中楼的一行回复那个人（楼中楼也能回复了）。\n- 点头像、名字进个人主页；回复里的 @名字 也能点。\n- 写回复时输入 @ 会提示名字。\n- 回复里附带的回测显示成卡片，点开就是那次回测。\n- 修好了楼中楼「查看全部」有时不出现的问题。\n",
   "platforms": {
     "android": {
-      "url": "https://github.com/liewstar/zsjk-updates/releases/download/v1.2.3/zsjk-1.2.3.apk"
+      "url": "https://github.com/liewstar/zsjk-updates/releases/download/v1.2.4/zsjk-1.2.4.apk"
     }
   },
   "package": {
-    "version": "1.2.3",
-    "build": 21,
-    "url": "com.joinquant.nsh-21.nshpkg",
-    "sha256": "bf94a02979def53268791f41dad0c6d83559611568457146844d729454f69a98",
-    "size": 799401,
+    "version": "1.2.4",
+    "build": 22,
+    "url": "com.joinquant.nsh-22.nshpkg",
+    "sha256": "8fa5f029cd3faa5574a2d316851eb710b61a65b7be8ced0c9f499219aff54de2",
+    "size": 810884,
     "minRuntime": "0.9.0"
   }
 }
