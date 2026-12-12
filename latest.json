@@ -1,18 +1,18 @@
 {
   "id": "com.joinquant.nsh",
-  "version": "1.2.2",
-  "notes": "- 第一次打开时有三屏引导：带回测的帖子怎么看、克隆后改代码跑回测、开模拟交易；最后一屏可以直接登录。设置里「使用引导」可以再看。\n",
+  "version": "1.2.3",
+  "notes": "- 需要新安装包时，检查更新（包括打开 App 时自动检查）直接弹出安装包更新，不用再重开一次。\n- 「我的策略」重新设计：一行一个策略，点进去是「编辑代码」和这个策略的回测记录（区间、运行时间、收益或状态）。\n- 我的收藏里的帖子能点开了。\n- 改代码时键盘弹出来，代码区铺到键盘上沿，不再被底部按钮挤小。\n- 拼图验证的滑块加了箭头。\n",
   "platforms": {
     "android": {
-      "url": "https://github.com/liewstar/zsjk-updates/releases/download/v1.2.2/zsjk-1.2.2.apk"
+      "url": "https://github.com/liewstar/zsjk-updates/releases/download/v1.2.3/zsjk-1.2.3.apk"
     }
   },
   "package": {
-    "version": "1.2.2",
-    "build": 20,
-    "url": "com.joinquant.nsh-20.nshpkg",
-    "sha256": "d89b271a01c252263f0d53e592fa3eac6d63b9fceb9dfb5ab3aa6289c95793b4",
-    "size": 783411,
+    "version": "1.2.3",
+    "build": 21,
+    "url": "com.joinquant.nsh-21.nshpkg",
+    "sha256": "bf94a02979def53268791f41dad0c6d83559611568457146844d729454f69a98",
+    "size": 799401,
     "minRuntime": "0.9.0"
   }
 }
