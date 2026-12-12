@@ -1,0 +1,14 @@
+{
+  "id": "com.joinquant.nsh",
+  "version": "1.1.1",
+  "notes": "- 在线更新测试：这一版只验证更新流程，功能和 1.1.0 一样。\n",
+  "platforms": {},
+  "package": {
+    "version": "1.1.1",
+    "build": 9,
+    "url": "com.joinquant.nsh-9.nshpkg",
+    "sha256": "6e2ee6a45ca432ebfd7a914ad4a625654e31923f72b3a5416524c83a9b9800f9",
+    "size": 500390,
+    "minRuntime": "0.9.0"
+  }
+}
