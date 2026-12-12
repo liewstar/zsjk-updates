@@ -1,18 +1,18 @@
 {
   "id": "com.joinquant.nsh",
-  "version": "1.1.4",
-  "notes": "- 帖子附件：正文下面一行文件名、大小、下载次数，点了用浏览器下载。\n- 克隆策略：「策略表现」右边的克隆按钮，先显示要花多少积分、现在有多少，确认后才扣；克隆过的直接打开「我的策略」。\n- 研究：帖子里的研究 notebook 可以直接在 App 里看（需要新安装包）。\n- 因子详情：IC 走势（逐日 + 22 日均线）、行业 IC、五组分组的累计收益曲线、最新因子值最大 / 最小的股票。\n- 作者主页：帖子、回复、关注、粉丝四栏，列表里可以直接关注。\n- 我的：新增「模拟交易」（收益曲线、指标、持仓、按日成交、日志）和「积分」（明细、任务、可兑换的商品）。「策略」数改成真实数量。\n- 回复：自己的回复可以编辑；自己的楼中楼长按可以编辑、删除；提问的人可以采纳最佳回答。\n- 「我的收藏」等空列表去掉了说明句。\n",
+  "version": "1.1.5",
+  "notes": "- 有新安装包时直接弹窗：点「更新」在 App 里下载，有进度条，下完自动打开安装界面，不用再去浏览器。\n- 第一次在 App 里装更新，系统会问一次「允许安装未知应用」，允许后点「安装」即可。\n",
   "platforms": {
     "android": {
-      "url": "https://usemagpie.ai/a/2b3cp4i6pp7uhp6y"
+      "url": "https://github.com/liewstar/zsjk-updates/releases/download/v1.1.5/zsjk-1.1.5.apk"
     }
   },
   "package": {
-    "version": "1.1.4",
-    "build": 12,
-    "url": "com.joinquant.nsh-12.nshpkg",
-    "sha256": "8092352a1704cc5355fa98d309804e235c72f7da809b68bc8037266fd0ede781",
-    "size": 631973,
+    "version": "1.1.5",
+    "build": 13,
+    "url": "com.joinquant.nsh-13.nshpkg",
+    "sha256": "d41e90a14207b8d64d151a79fad80a9fe64f6ddbd0c645cef8cfeedfd2170a69",
+    "size": 641755,
     "minRuntime": "0.9.0"
   }
 }
