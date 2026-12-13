@@ -1,18 +1,18 @@
 {
   "id": "com.joinquant.nsh",
-  "version": "1.2.5",
-  "notes": "- 写帖子时键盘弹出来，正文铺满屏幕、光标那一行一直看得见，不会再被输入法挡住。\n- 发帖插图片更稳。\n- 帖子正文的换行和网站一样了；单独一行的图片铺满宽度，不再挤成一小条。\n- 返回更顺手：在其他标签页按返回先回首页，首页按两次才退出；从帖子返回不会再一下退出 App。\n- 点自己的名字能打开自己的主页了。\n- 「我的」上的策略数和「我的策略」列表对得上了，切到「我的」时积分、关注等数字也会刷新。\n",
+  "version": "1.2.6",
+  "notes": "- 评论里别人附带的回测也能克隆了（同网站），还能看到被克隆了几次和策略源码。\n- 积分能在 App 里领了：积分页的任务里点「领取」「签到」，拖一下拼图就领到。\n- 点消息里的评论，直接跳到帖子里的那条评论，并淡淡标出来。\n- 作者主页的「粉丝」「关注」数能点了，点了直接看列表。\n- 评论、帖子里的表情不会再变成问号了。\n- 新消息不用再手动刷新：App 开着时每分钟检查一次，底栏「消息」的红点会自己亮；切到消息页、回到 App 时自动拉最新的消息。\n- 没点开消息页时不会再把消息悄悄标成已读。\n",
   "platforms": {
     "android": {
-      "url": "https://github.com/liewstar/zsjk-updates/releases/download/v1.2.5/zsjk-1.2.5.apk"
+      "url": "https://github.com/liewstar/zsjk-updates/releases/download/v1.2.6/zsjk-1.2.6.apk"
     }
   },
   "package": {
-    "version": "1.2.5",
-    "build": 23,
-    "url": "com.joinquant.nsh-23.nshpkg",
-    "sha256": "c239f1a75396a79217d45667925f8b84034462ebcd2e8a16157c79c81875441f",
-    "size": 815936,
+    "version": "1.2.6",
+    "build": 24,
+    "url": "com.joinquant.nsh-24.nshpkg",
+    "sha256": "1727c5b283856891cf82056da0c19d0fe338f3a86497a16fe571578de34e6072",
+    "size": 832609,
     "minRuntime": "0.9.0"
   }
 }
