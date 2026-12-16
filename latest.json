@@ -1,18 +1,18 @@
 {
   "id": "com.joinquant.nsh",
-  "version": "1.2.9",
-  "notes": "- AI 跑回测不再干等：提交后对话里马上出现一张回测卡片，显示后台进度、已跑到哪天和目前收益，你可以接着聊别的或离开。只有几个月的短区间试跑，AI 才会等一下，看有没有报错。\n- 回测跑完或出错会弹提示，卡片上有「让 AI 分析结果」「让 AI 看看报错」；你下次跟 AI 说话时，它会自动拿到跑完的结果。\n- 修好 AI 做事步骤一直转圈：做完的步骤会马上打勾。\n",
+  "version": "1.2.10",
+  "notes": "- 新增「使用须知」：第一次打开时说明掌上聚宽是非官方的免费客户端、内容不构成投资建议、AI 操作和数据去向，同意后才能使用；设置里随时能看。\n- 修好「问 AI」回答时收起输入法、弹层停在半空下不来：回答改成攒一会儿再刷新，长回答也不会把界面卡住，AI 助手标签页同样受益。\n- AI 回答时切到别的 App 也会接着写：回答期间通知栏有一条「AI 正在回答」，答完自动消失。万一还是断了（比如手机系统强行清后台），回到 App 后自动接上，已经写出来的接着往下写；真接不上时保留已写的部分，发「继续」就能接着写。\n",
   "platforms": {
     "android": {
-      "url": "https://github.com/liewstar/zsjk-updates/releases/download/v1.2.9/zsjk-1.2.9.apk"
+      "url": "https://github.com/liewstar/zsjk-updates/releases/download/v1.2.10/zsjk-1.2.10.apk"
     }
   },
   "package": {
-    "version": "1.2.9",
-    "build": 27,
-    "url": "com.joinquant.nsh-27.nshpkg",
-    "sha256": "a1c4f07414588ad4a976ba90441f2499739f1cb7e58a676aa107613b2081358f",
-    "size": 1625403,
+    "version": "1.2.10",
+    "build": 28,
+    "url": "com.joinquant.nsh-28.nshpkg",
+    "sha256": "e1d7c40e909b4d8618d3fdae0a5f136808e09a6d8f654c35991db4911de16ff3",
+    "size": 1647411,
     "minRuntime": "0.9.0"
   }
 }
