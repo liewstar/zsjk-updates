@@ -1,7 +1,7 @@
 {
   "id": "com.joinquant.nsh",
   "version": "1.2.10",
-  "notes": "- 新增「使用须知」：第一次打开时说明掌上聚宽是非官方的免费客户端、内容不构成投资建议、AI 操作和数据去向，同意后才能使用；设置里随时能看。\n- 修好「问 AI」回答时收起输入法、弹层停在半空下不来：回答改成攒一会儿再刷新，长回答也不会把界面卡住，AI 助手标签页同样受益。\n- AI 回答时切到别的 App 也会接着写：回答期间通知栏有一条「AI 正在回答」，答完自动消失。万一还是断了（比如手机系统强行清后台），回到 App 后自动接上，已经写出来的接着往下写；真接不上时保留已写的部分，发「继续」就能接着写。\n",
+  "notes": "- AI 助手支持 OpenCode Go：设置里「服务」选 OpenCode Go，填上 Key 就能用；OpenCode 要求的会话号等请求头自动带上，模型列表只列能对话的模型。\n",
   "platforms": {
     "android": {
       "url": "https://github.com/liewstar/zsjk-updates/releases/download/v1.2.10/zsjk-1.2.10.apk"
@@ -9,10 +9,10 @@
   },
   "package": {
     "version": "1.2.10",
-    "build": 28,
-    "url": "com.joinquant.nsh-28.nshpkg",
-    "sha256": "e1d7c40e909b4d8618d3fdae0a5f136808e09a6d8f654c35991db4911de16ff3",
-    "size": 1647411,
+    "build": 29,
+    "url": "com.joinquant.nsh-29.nshpkg",
+    "sha256": "5d55c72322dcff0d1c735c3158df11c2ddf0fe636d59fde5d0e59961c659ac0e",
+    "size": 1649828,
     "minRuntime": "0.9.0"
   }
 }
